@@ -1,0 +1,15 @@
+﻿# Render blueprint (optional)
+services:
+  - type: web
+    name: tg-deleted-bot
+    env: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: DB_PATH
+        value: bot.db
+      - key: LOG_LEVEL
+        value: INFO

@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+bot.db
+bot.db-shm
+bot.db-wal
+.venv/
+venv/
